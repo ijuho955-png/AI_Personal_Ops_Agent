@@ -1,0 +1,53 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+
+# ==========================
+# Virtual Environment
+# ==========================
+venv/
+env/
+.venv/
+
+# ==========================
+# OS, Editor
+# ==========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ==========================
+# Reports & Data
+# ==========================
+data/raw/*
+data/summaries/*
+data/reports/*
+
+# Keep folder structure
+!data/raw/.gitkeep
+!data/summaries/.gitkeep
+!data/reports/.gitkeep
+
+# ==========================
+# Environment variables
+# ==========================
+.env
+
+# ==========================
+# FastAPI / uvicorn
+# ==========================
+*.pid
+*.sock
+
+# ==========================
+# Cache
+# ==========================
+.cache/
+*.tmp
